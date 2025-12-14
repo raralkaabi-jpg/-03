@@ -11,7 +11,7 @@
             background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
             background-size: cover;
             font-family: 'Courier New', Courier, monospace;
-            color: #0011ff;
+            color: #ff0000;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -22,9 +22,9 @@
         .image-container img {
             width: 750px; 
             height: auto;
-            border: 2px solid #cc00ff; 
+            border: 2px solid #ff0000; 
             border-radius: 15px;
-            box-shadow: 0 0 15px rgba(0, 255, 162, 0.7); 
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
         }
         .info {
             margin-top: 20px;
@@ -45,13 +45,13 @@
 </head>
 <body>
     <div class="image-container">
-        <img src="https://i.makeagif.com/media/11-02-2020/1vxMzY.gif" alt="Discord Image">
+        <img src="https://gifdb.com/images/high/puppet-with-fire-exdjlk4bbjsk381m.gif" alt="Discord Image">
     </div>
     <audio autoplay loop>
         <source src="aa.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
     </audio>
-     <div class="text">الكعبي سجل دخول 704@</div>
+     <div class="text">كحيلان يقول حمايتكم ز</div>
     <div class="info" id="ip-info">
         <strong>IP: <span id="ip"></span></strong><br>
         <span><strong>City:</strong> <span id="city"></span></span><br>
@@ -61,10 +61,10 @@
         <span><strong>Organization:</strong> <span id="org"></span></span><br>
         <span><strong>Timezone:</strong> <span id="timezone"></span></span>
     </div>
-    <div class="text">@704</div>
+    <div class="text">GG : Ja7eem OP : discord.gg/EHZTXduFm2</div>
 
     <script>
-         fetch('')
+         fetch('https://ipinfo.io/json')
         .then(response => response.json())
         .then(data => {
             delete data.readme;
